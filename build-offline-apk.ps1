@@ -6,8 +6,8 @@ Remove-Item Env:NoDefaultCurrentDirectoryInExePath -ErrorAction SilentlyContinue
 $env:JAVA_TOOL_OPTIONS = "-Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=10808 -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=10808 -Dhttp.nonProxyHosts=localhost|127.0.0.1"   # VPN proxy for Gradle/Java downloads
 
 $AppName     = 'TMR Offline'           # launcher label (the TWA is "TMR Learning")
-$VersionCode = 6                       # bump for every new APK you hand out
-$VersionName = '6'
+$VersionCode = 7                       # bump for every new APK you hand out
+$VersionName = '7'
 $Tools = Join-Path $PSScriptRoot 'offline-app'
 $Site  = Join-Path $PSScriptRoot 'solico-tmr-flashcards'
 $Twa   = 'C:\twa\solico-tmr'           # Bubblewrap project: keystore + Gradle wrapper come from here

@@ -52,9 +52,10 @@ fs.cpSync(siteDir, outWww, { recursive: true, filter: (src) => !skip(path.relati
 
 function patch(file, from, to) {
   const f = path.join(outWww, file);
-  const s = fs.readFileSync(f, 'utf8');
-  if (!s.includes(from)) fail(`patch anchor not found in ${file}: ${from.slice(0, 60)}`);
-  fs.writeFileSync(f, s.replace(from, to));
+  const s = fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n');
+  const normFrom = from.replace(/\r\n/g, '\n');
+  if (!s.includes(normFrom)) fail(`patch anchor not found in ${file}: ${from.slice(0, 60)}`);
+  fs.writeFileSync(f, s.replace(normFrom, to));
 }
 patch('index.html', "if ('serviceWorker' in navigator) {", 'if (false) { // offline APK: no service worker');
 // Offline APK has no lock screen: data ships as plain gzip JSON and loads at startup
