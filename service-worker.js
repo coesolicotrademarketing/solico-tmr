@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tmr-app-v32-beverage-update';
+const CACHE_NAME = 'tmr-app-v33-20261205';
 
 const ASSETS_TO_CACHE = [
   './',
