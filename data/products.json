@@ -1705,8 +1705,8 @@
     },
     {
         "id":  "72",
-        "category_id":  "1",
-        "sub_category":  "پنیر صبحانه",
+        "category_id":  "4",
+        "sub_category":  "",
         "sku":  "TEMP72",
         "product_name_raw":  "مارگارین سفره 100g فویلی",
         "slogan":  "لطافت و عطر بی‌نظیر گیاهی در هر بار استفاده بر سر سفره شما",
@@ -6673,8 +6673,8 @@
     },
     {
         "id":  "286",
-        "category_id":  "1",
-        "sub_category":  "پنیر صبحانه",
+        "category_id":  "37",
+        "sub_category":  "",
         "sku":  "TEMP287",
         "product_name_raw":  "کالباس مرغ آمل فله",
         "slogan":  "لذت طعم اصیل مرغ با پنیرهای ۵ ستاره آمل در هر برش",
@@ -9745,8 +9745,8 @@
     },
     {
         "id":  "417",
-        "category_id":  "1",
-        "sub_category":  "پنیر صبحانه",
+        "category_id":  "37",
+        "sub_category":  "",
         "sku":  "TEMP435",
         "product_name_raw":  "کالباس مرغ آمل وکیوم 300 بارکددار",
         "slogan":  "لذت طعم اصیل کالباس مرغ آمل در هر برش تازه",
@@ -23425,8 +23425,8 @@
     },
     {
         "id":  "1018",
-        "category_id":  "1",
-        "sub_category":  "پنیر صبحانه",
+        "category_id":  "4",
+        "sub_category":  "",
         "sku":  "TEMP1094",
         "product_name_raw":  "مارگارین سفره 50g فویلی",
         "slogan":  "طعم لذیذ و سبک روی سفره صبحانه با مارگارین فویلی ویلی",

@@ -73,10 +73,10 @@ const CATEGORIES_TAXONOMY = [
         id: 1, business: 'لبنیات', name: 'پنیر', icon: '🧀',
         subcategories: [
             { name: 'پنیر طبیعی', icon: '🧀' },
-            { name: 'پنیر تازه', icon: '🥛' },
-            { name: 'پنیر آشپزی', icon: '🍕' },
-            { name: 'پنیر صبحانه', icon: '🧈' },
-            { name: 'کشک', icon: '🥣' }
+            { name: 'پنیر تازه', icon: '🌿' },
+            { name: 'پنیر آشپزی', icon: '🍳' },
+            { name: 'پنیر صبحانه', icon: '🍞' },
+            { name: 'کشک', icon: '🥄' }
         ]
     },
     { id: 2, business: 'لبنیات', name: 'آژیل', icon: '🥜' },
