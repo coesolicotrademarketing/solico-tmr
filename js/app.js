@@ -69,7 +69,16 @@ const BUSINESS_LIST = [
 
 // 45 Exact Categories with Icons
 const CATEGORIES_TAXONOMY = [
-    { id: 1, business: 'لبنیات', name: 'پنیر', icon: '🧀' },
+    {
+        id: 1, business: 'لبنیات', name: 'پنیر', icon: '🧀',
+        subcategories: [
+            { name: 'پنیر طبیعی', icon: '🧀' },
+            { name: 'پنیر تازه', icon: '🥛' },
+            { name: 'پنیر آشپزی', icon: '🍕' },
+            { name: 'پنیر صبحانه', icon: '🧈' },
+            { name: 'کشک', icon: '🥣' }
+        ]
+    },
     { id: 2, business: 'لبنیات', name: 'آژیل', icon: '🥜' },
     { id: 3, business: 'لبنیات', name: 'دسر', icon: '🍮' },
     { id: 4, business: 'لبنیات', name: 'چربی', icon: '🧈' },

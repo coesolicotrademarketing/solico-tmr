@@ -2,7 +2,29 @@
   {
     "category_id": "1",
     "category_name": "پنیر",
-    "business": "لبنیات"
+    "business": "لبنیات",
+    "subcategories": [
+      {
+        "name": "پنیر طبیعی",
+        "icon": "🧀"
+      },
+      {
+        "name": "پنیر تازه",
+        "icon": "🥛"
+      },
+      {
+        "name": "پنیر آشپزی",
+        "icon": "🍕"
+      },
+      {
+        "name": "پنیر صبحانه",
+        "icon": "🧈"
+      },
+      {
+        "name": "کشک",
+        "icon": "🥣"
+      }
+    ]
   },
   {
     "category_id": "2",
