@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tmr-app-v45-20261231';
+const CACHE_NAME = 'tmr-app-v46-20261231';
 
 const ASSETS_TO_CACHE = [
   './',
@@ -6,7 +6,7 @@ const ASSETS_TO_CACHE = [
   './manifest.json',
   './service-worker.js',
   './css/app.css?v=20261214-v22',
-  './js/app.js?v=20261231-v27',
+  './js/app.js?v=20261231-v28',
   './data/products.enc',
   './data/categories.json',
   './assets/icons/icon.svg',
@@ -16,7 +16,9 @@ const ASSETS_TO_CACHE = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(ASSETS_TO_CACHE))
+      .then((cache) => Promise.all(
+        ASSETS_TO_CACHE.map((url) => cache.add(new Request(url, { cache: 'no-cache' })))
+      ))
       .then(() => self.skipWaiting())
   );
 });
@@ -48,7 +50,7 @@ self.addEventListener('fetch', (event) => {
       url.pathname === '/' ||
       url.pathname.endsWith('/')) {
     event.respondWith(
-      fetch(event.request)
+      fetch(event.request, { cache: 'no-cache' })
         .then((networkResponse) => {
           if (networkResponse && networkResponse.status === 200) {
             const responseToCache = networkResponse.clone();

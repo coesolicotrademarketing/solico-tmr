@@ -323,7 +323,7 @@ async function fetchEncryptedProducts() {
     let lastError = null;
     for (const path of candidatePaths) {
         try {
-            const response = await fetch(path);
+            const response = await fetch(path, { cache: 'no-cache' });
             if (response.ok) {
                 return await response.arrayBuffer();
             }
